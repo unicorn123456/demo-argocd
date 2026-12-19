@@ -1,0 +1,13 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: ikbal-nginx-demo
+  labels:
+    app: ikbal-nginx-demo
+spec:
+  to:
+    kind: Service
+    name: ikbal-nginx-demo
+    weight: 100
+  port:
+    targetPort: http
